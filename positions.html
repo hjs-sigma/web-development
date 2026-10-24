@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .box-static {
+        position: static;
+        background-color: lightblue;
+        
+    }
+
+    .box-relative {
+        position: relative;
+        background-color: lightgreen;
+        left:50px
+    }
+
+    .box-absolute {
+        position: absolute;
+        top: 10px;
+        right: 100px;
+        background-color: lightcoral;
+       
+    }
+
+    .box-fixed {
+        position: fixed;
+        top: 0;
+        right: 0;
+        background-color: lightgoldenrodyellow;
+       
+    }
+
+    .box-sticky {
+        position: sticky;
+        top: 0;
+        background-color: lightpink;
+       
+    }
+</style>
+<body>
+
+    <div>1.Static</div>
+    <div class="box-static">Static box</div>
+
+    <div>2.Relative</div>
+    <div class="box-relative">Relative box</div>
+
+    <div>3.Absolute</div>
+    <div class="box-absolute">Absolute box</div>
+
+    <div>4.Fixed</div>
+    <div class="box-fixed">Fixed box</div>
+
+    <div>5.Sticky</div>
+    <div class="box-sticky">Sticky box</div>
+
+</body>
