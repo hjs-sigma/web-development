@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Comic Book</title>
+    <style>
+        .comic{
+            display: flex;
+            background-color: rgb(30, 154, 255);
+            gap:15px;
+            justify-content: space-around;
+            margin-top: 20px;
+        }
+        .card{
+            background-color: rgb(104, 217, 255);
+            border: 5px solid rgb(255, 255, 255);
+            padding: 10px;
+            height: 400px;
+            width: 400px;
+            
+        }
+    </style>
+</head>
+<body style="background-color: rgb(168, 216, 255); font-family: 'Courier New', Courier, monospace;">
+    <h1 style="text-align: center;">My Digital Comic Book</h1>
+    <div class="comic">
+        <div class="card">
+            <h2 id="dialogue1" style="text-align: center;">Dialogue 1</h2>
+            <img id="scene1" src="hungrycat.png" height="300">
+        </div>
+        <div class="card">
+            <h2 id="dialogue2" style="text-align: center;  ">Dialogue 2</h2>
+            <img id="scene2" src="sandwich.png" height="300">
+        </div>
+        <div class="card">
+            <h2 id="dialogue3" style="text-align: center;">Dialogue 3</h2>
+            <img id="scene3" src="happycat.png" height="300">
+        </div>
+    </div>
+</body>
+<script src="digitalcomicbook.js"></script>
+</html>
