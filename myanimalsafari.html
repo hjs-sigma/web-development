@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Animal Safari</title>
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <style>
+        .safari-slide {
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2em;
+        }
+        .slide-forest {
+            background-color: forestgreen;
+            color: white;
+        }
+        .slide-ocean {
+            background-color: steelblue;
+            color: white;
+        }
+        .slide-desert {
+            background-color: sandybrown;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div id="safariCarousel" class="carouselSlide"e data-ride="carousel">
+        <ol class="carousel-indicators">
+            <li data-target="#safariCarousel" data-slide-to="0" class="active"></li>
+            <li data-target="#safariCarousel" data-slide-to="1"></li>
+            <li data-target="#safariCarousel" data-slide-to="2"></li>
+        </ol>
+    </div>
+
+    <div class="carousel-inner">
+        <div class="carousel-item active safari-slide slide-forest">
+            🌳Forest Safari🌿
+        </div>
+        <div class="carousel-item safari-slide slide-ocean">
+            🌊Ocean Safari🐬
+        </div>
+        <div class="carousel-item safari-slide slide-desert">
+            🏜️Desert Safari🐪
+        </div>
+    </div>
+<div>
+        
+    <a class="carousel-control-prev" href="#safariCarousel" role="button" data-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="sr-only">Previous</span>
+    </a>
+    <a class="carousel-control-next" href="#safariCarousel" role="button" data-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="sr-only">Next</span>
+    </a>
+</div>
+
+<!--jQuery-->
+<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+
+<!-- Popper.js -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+
+<!-- Bootstrap JS -->
+
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+
+</body>
+</html>
