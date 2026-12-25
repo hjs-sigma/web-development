@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Magic Aquarium</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #e0f7fa;
+        }
+        #aquarium {
+            width: 800px;
+            height:300px;
+            margin: 20px auto;
+            padding: 20px;
+            border: 2px solid #00796b;
+            border-radius: 10px;
+            background-color: #b2ebf2;
+        }
+        #fish {
+            transition: transform 0.5s, width 0.5s;
+        }
+        #buttons {
+            margin-top: 20px;
+        }
+        button {
+            margin: 5px;
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #63ffed;
+            color: rgb(0, 41, 35);
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #004244;
+            color:#63ffed;
+        }
+    </style>
+</head>
+<body>
+    <h1>My Magic Aquarium</h1>
+    <div id="aquarium"> 
+        <img id="fish" src="fish.png" width="150">
+        <p id="message">Welcome to my magic aquarium!</p>
+    </div>
+    <div id="buttons">
+        <button onclick="changewater()">Change Water Color</button>
+        <button onclick="changesize()">Change Fish Size</button>
+        <button onclick="rotate()">Rotate Fish</button>
+        <button onclick="show()">Show Creature</button>
+        <button onclick="hide()">Hide Creature</button>
+    </div>
+        
+</body>
+ <script src="fishaq.js"></script>
+</html>
