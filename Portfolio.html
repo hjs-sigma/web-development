@@ -28,6 +28,20 @@
         div {
             padding: 20px;
         } 
+        .card-container {
+       display:flex;         
+       gap: 20px;              
+       }
+
+     .card {
+      color: rgb(66, 27, 0);
+      flex: 1;               
+      padding: 20px;
+      border: 1px solid #462a02;
+      border-radius: 8px;
+      background-color: #7e5200;
+      text-align: center;
+      }
     </style>    
 </head>
 
@@ -57,6 +71,30 @@
             <li><p><b>Web Development</b> A portfolio website(This website)</p></li>
         </ul>
     </div>
-    
+
+    <div id="projects" class="card-container">
+
+
+        <div class="card" style="text-align: center; border: 1px solid #ccc; padding: 20px; margin: 20px; border-radius: 10px; background-color: #fff;">
+         
+         <img src="animal.jpg" alt="Animal Safari" width="450" height="300">
+          <h3>Animal Safari</h3>
+          <h4>A Bootstrap Project</h4>
+         <p>A project I made in HTML called Animal Safari. It shows carousel slides about different animal environments.</p>
+        </div> 
+        
+        <div class="card" style="text-align: center; border: 1px solid #ccc; padding: 20px; margin: 20px; border-radius: 10px; background-color: #fff;">
+         
+         <img src="pacman.png" alt="PacMan" width="450" height="300">
+          <h3>PacMan</h3>
+          <h4>A Scratch Project</h4>
+         <p>A classic PacMan game built Scratch. It has a maze, ghosts, and PacMan that can be controlled with the arrow keys.</p>
+        </div> 
+
+
+    </div>
+
+
+
 </body>
 </html>
