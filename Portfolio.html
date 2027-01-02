@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7e75c;
+            margin: 0;
+            padding: 0;
+        }
+        nav {
+            background-color: #85601d;
+            padding: 10px;
+            position:sticky;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            position:sticky;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        div {
+            padding: 20px;
+        } 
+        .card-container {
+       display:flex;         
+       gap: 20px;              
+       }
+
+     .card {
+      color: rgb(66, 27, 0);
+      flex: 1;               
+      padding: 20px;
+      border: 1px solid #462a02;
+      border-radius: 8px;
+      background-color: #7e5200;
+      text-align: center;
+      }
+    </style>    
+</head>
+
+<body>
+    <nav style="text-align: center; ">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#journey">Journey</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>  
+    </nav>
+    <div id="home">
+      <p id="greeting" style="text-align: center;"></p>
+       <h1 style="text-align: center; font-family: monospace;">Hi! I am Priyangshu. I like to build games, apps and websites.</h1>
+       <p style="text-align: center; font-family: monospace;">I am in grade 6 and I am learning about web development.</p>
+       <img src="profile.avif" alt="Profile Picture" width="200" style="display: block; margin: 0 auto;">
+    </div>
+    <div id="about">
+        <h2 style="text-align: center; font-family: monospace;">About Me</h2>
+        <p style="text-align: center; font-family: monospace;">I started coding in code.org gumball studio and game lab, where I learned about JS. Then I was taught scratch, machine learning, and MIT App Inventor.From there, I started web development coding, where I learned about HTML, and to bring the websites to life, I learned more about JavaScript, where we are now.</p>
+        <h2>My Journey</h2>
+        <ul >
+            <li><p><b>Code.org</b> Spriteless animations</p></li>
+            <li><p><b>Scratch</b> A pacman game</p></li>
+            <li><p><b>Machine Learning</b> Object recognition</p></li>
+            <li><p><b>MIT App Inventor</b> A calculator app</p></li>
+            <li><p><b>Web Development</b> A portfolio website(This website)</p></li>
+        </ul>
+    </div>
+
+    <div id="projects" class="card-container">
+
+
+        <div class="card" style="text-align: center; border: 1px solid #ccc; padding: 20px; margin: 20px; border-radius: 10px; background-color: #fff;">
+         
+         <img src="animal.jpg" alt="Animal Safari" width="450" height="300">
+          <h3>Animal Safari</h3>
+          <h4>A Bootstrap Project</h4>
+         <p>A project I made in HTML called Animal Safari. It shows carousel slides about different animal environments.</p>
+        </div> 
+        
+        <div class="card" style="text-align: center; border: 1px solid #ccc; padding: 20px; margin: 20px; border-radius: 10px; background-color: #fff;">
+         
+         <img src="pacman.png" alt="PacMan" width="450" height="300">
+          <h3>PacMan</h3>
+          <h4>A Scratch Project</h4>
+         <p>A classic PacMan game built Scratch. It has a maze, ghosts, and PacMan that can be controlled with the arrow keys.</p>
+        </div> 
+
+
+    </div>
+
+
+
+</body>
+</html>
